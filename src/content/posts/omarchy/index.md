@@ -99,6 +99,15 @@ Look at the [Omarchy themes](https://learn.omacom.io/2/the-omarchy-manual/52/the
 ```bash
 omarchy-theme-install https://github.com/dfrico/omarchy-solarized-light-theme.git
 ```
+
+eg:
+- https://github.com/peterholko/omarchy-bubblegum-theme
+- https://github.com/megabyte0x/omarchy-coffee-latte-theme
+- https://github.com/beijingrong/omarchy-dream-of-the-red-chamber-theme
+- https://github.com/rafalyovson/omarchy-jade-crane-dark-theme
+- https://github.com/kyryl-bogach/omarchy-luna-xp-theme
+- https://github.com/ankur311sudo/snow_black
+
 # Omarchy 4 (Quattro) – Key Highlights
 
 ## 1. Quickshell – Unified Desktop Shell
@@ -113,6 +122,9 @@ omarchy-theme-install https://github.com/dfrico/omarchy-solarized-light-theme.gi
 - Allows users to install plugins directly from Git repositories.
 - Supports enabling, disabling, and removing plugins.
 - Makes it easier for the community to extend Omarchy.
+
+eg:
+- toggle light/dark theme: https://github.com/mwikala/omarchy-auto-theme
 
 ## 3. Improved Desktop Experience
 - Unified application launcher.
