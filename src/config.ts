@@ -59,8 +59,8 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar_3.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "Thợ Dev",
-	bio: "Software developer",
+	name: "lcaohoanq",
+	bio: "Software Engineer",
 	/*
     Visit https://icones.js.org/ for icon codes
     You will need to install the corresponding icon set if it's not already included
