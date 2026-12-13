@@ -99,3 +99,48 @@ Look at the [Omarchy themes](https://learn.omacom.io/2/the-omarchy-manual/52/the
 ```bash
 omarchy-theme-install https://github.com/dfrico/omarchy-solarized-light-theme.git
 ```
+# Omarchy 4 (Quattro) – Key Highlights
+
+## 1. Quickshell – Unified Desktop Shell
+- Replaces several standalone desktop components with a unified shell.
+- Built on Qt, QML, and JavaScript.
+- Provides a consistent experience across the desktop.
+- Supports custom widgets, panels, notifications, launchers, and system controls.
+- Makes desktop customization more flexible and extensible.
+
+## 2. Plugin Ecosystem
+- Introduces a plugin management system.
+- Allows users to install plugins directly from Git repositories.
+- Supports enabling, disabling, and removing plugins.
+- Makes it easier for the community to extend Omarchy.
+
+## 3. Improved Desktop Experience
+- Unified application launcher.
+- Improved notifications and system controls.
+- More customizable desktop panels and widgets.
+- Enhanced theme management and visual consistency.
+
+## 4. Developer-Friendly Environment
+- Better integration with development tools.
+- Supports terminal-based workflows.
+- Provides a customizable environment for developers.
+- Offers opportunities to automate and extend desktop functionality.
+
+## 5. Key Architectural Difference
+
+| Omarchy 3 | Omarchy 4 |
+|---|---|
+| Multiple standalone desktop tools | Unified Quickshell-based interface |
+| Separate component configurations | More centralized UI architecture |
+| Independent UI applications | Integrated desktop shell |
+| Traditional customization | Extensible plugin ecosystem |
+
+## 6. Why Omarchy 4 Matters
+- Moves beyond simple desktop customization.
+- Introduces a more integrated and extensible desktop architecture.
+- Makes it easier to build custom desktop experiences.
+- Demonstrates how modern Linux desktop environments can be developed using Qt and QML.
+
+**Key Takeaway:**
+
+Omarchy 4 is not just a visual upgrade. Its biggest change is the introduction of Quickshell, bringing multiple desktop components into a more unified, customizable, and extensible architecture.
